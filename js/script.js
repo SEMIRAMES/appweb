@@ -2,17 +2,17 @@ let produtos = [];
 
 function cadastrarProduto() {
 
-    let nome =
-        document.getElementById("nome").value;
-
-    let preco =
-        document.getElementById("preco").value;
+    let nome    = document.getElementById("nome").value;
+    let preco   = document.getElementById("preco").value;
+    let estoque = document.getElementById("estoque").value;
 
     produtos.push({
         nome,
-        preco
+        preco,
+        estoque
     });
 
+    
     atualizarLista();
 }
 
